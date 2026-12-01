@@ -1,6 +1,6 @@
 <!--
   Advisory source of truth: Yanchon918s/ao9s-blog  src/data/works.ts
-  Verified 2026-10-05: all 20 GHSA entries are state=published and credit Yanchon918s.
+  Verified 2026-12-01: all 30 advisory entries are public and credit Yanchon918s (GHSA state=published / CVE records PUBLISHED).
   When works.ts changes, update the counter badges and the icon row below.
 -->
 
@@ -49,14 +49,14 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Projects-13-0969DA?style=for-the-badge" alt="13 projects" />
-<img src="https://img.shields.io/badge/Advisories-20-0969DA?style=for-the-badge" alt="20 advisories" />
-<img src="https://img.shields.io/badge/CVE-12-0969DA?style=for-the-badge" alt="12 CVEs" />
+<img src="https://img.shields.io/badge/Projects-20-0969DA?style=for-the-badge" alt="20 projects" />
+<img src="https://img.shields.io/badge/Advisories-30-0969DA?style=for-the-badge" alt="30 advisories" />
+<img src="https://img.shields.io/badge/CVE-23-0969DA?style=for-the-badge" alt="23 CVEs" />
 
-<img src="https://img.shields.io/badge/Critical-7-B60205?style=for-the-badge" alt="7 critical" />
-<img src="https://img.shields.io/badge/High-9-D93F0B?style=for-the-badge" alt="9 high" />
-<img src="https://img.shields.io/badge/Medium-3-FBCA04?style=for-the-badge" alt="3 medium" />
-<img src="https://img.shields.io/badge/Low-1-6C757D?style=for-the-badge" alt="1 low" />
+<img src="https://img.shields.io/badge/Critical-9-B60205?style=for-the-badge" alt="9 critical" />
+<img src="https://img.shields.io/badge/High-12-D93F0B?style=for-the-badge" alt="12 high" />
+<img src="https://img.shields.io/badge/Medium-5-FBCA04?style=for-the-badge" alt="5 medium" />
+<img src="https://img.shields.io/badge/Low-3-6C757D?style=for-the-badge" alt="3 low" />
 
 <br />
 
@@ -72,7 +72,11 @@
 <a href="https://github.com/thorsten/phpMyFAQ/security/advisories" title="phpMyFAQ"><img src="https://github.com/phpMyFAQ.png?size=96" width="48" height="48" alt="phpMyFAQ" title="phpMyFAQ" /></a>&nbsp;
 <a href="https://github.com/fission/fission/security/advisories/GHSA-qf5v-m7p4-95rp" title="Fission"><img src="https://github.com/fission.png?size=96" width="48" height="48" alt="Fission" title="Fission" /></a>&nbsp;
 <a href="https://github.com/sandboxie-plus/Sandboxie/security/advisories" title="Sandboxie-Plus"><img src="https://github.com/sandboxie-plus.png?size=96" width="48" height="48" alt="Sandboxie-Plus" title="Sandboxie-Plus" /></a>&nbsp;
-<a href="https://github.com/cryptomator/cryptomator/security/advisories" title="Cryptomator"><img src="https://github.com/cryptomator.png?size=96" width="48" height="48" alt="Cryptomator" title="Cryptomator" /></a>
+<a href="https://github.com/cryptomator/cryptomator/security/advisories" title="Cryptomator"><img src="https://github.com/cryptomator.png?size=96" width="48" height="48" alt="Cryptomator" title="Cryptomator" /></a>&nbsp;
+<a href="https://github.com/portainer/portainer/security/advisories/GHSA-jmr9-98g4-2phv" title="Portainer"><img src="https://github.com/portainer.png?size=96" width="48" height="48" alt="Portainer" title="Portainer" /></a>&nbsp;
+<a href="https://github.com/boxlite-ai/boxlite/security/advisories/GHSA-gcv3-45r8-25hc" title="BoxLite"><img src="https://github.com/boxlite-ai.png?size=96" width="48" height="48" alt="BoxLite" title="BoxLite" /></a>&nbsp;
+<a href="https://github.com/open-dxp/opendxp/security/advisories/GHSA-x4qf-6c7c-5x5r" title="OpenDXP"><img src="https://github.com/open-dxp.png?size=96" width="48" height="48" alt="OpenDXP" title="OpenDXP" /></a>&nbsp;
+<a href="https://github.com/verbb/formie/security/advisories/GHSA-565m-g33j-jq96" title="Formie"><img src="https://github.com/verbb.png?size=96" width="48" height="48" alt="Formie" title="Formie" /></a>
 
 <br />
 
